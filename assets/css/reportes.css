@@ -1,0 +1,522 @@
+
+/* ==========================================
+   GESTIONPRO - REPORTES PROFESIONALES
+========================================== */
+
+.reportes-contenido {
+    background: #f3f6fb;
+    min-height: 100vh;
+    padding: 35px;
+    color: #192b43;
+}
+
+/* ENCABEZADO */
+
+.reportes-encabezado {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 25px;
+    margin-bottom: 35px;
+}
+
+.reportes-etiqueta {
+    display: inline-block;
+    color: #3479d5;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1.8px;
+    margin-bottom: 10px;
+}
+
+.reportes-encabezado h1 {
+    color: #142943;
+    font-size: 30px;
+    font-weight: 800;
+    letter-spacing: -.7px;
+    margin: 0;
+}
+
+.reportes-encabezado p {
+    color: #78879b;
+    font-size: 14px;
+    margin-top: 9px;
+    line-height: 1.6;
+}
+
+.reporte-fecha {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    background: white;
+    padding: 15px 20px;
+    border: 1px solid #e8edf4;
+    border-radius: 11px;
+    box-shadow: 0 3px 12px rgba(23, 48, 80, .04);
+}
+
+.fecha-icono {
+    width: 42px;
+    height: 42px;
+    display: grid;
+    place-items: center;
+    border-radius: 10px;
+    background: #edf4ff;
+    color: #3479d5;
+    font-size: 22px;
+}
+
+.reporte-fecha div {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.reporte-fecha small {
+    color: #8b98a9;
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.reporte-fecha strong {
+    color: #263c58;
+    font-size: 15px;
+}
+
+/* SECCIONES */
+
+.bloque-reportes,
+.tabla-seccion {
+    margin-bottom: 28px;
+}
+
+.titulo-seccion {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 17px;
+}
+
+.titulo-seccion h2 {
+    color: #1b304b;
+    font-size: 19px;
+    font-weight: 800;
+    margin: 0;
+}
+
+.titulo-seccion p {
+    color: #8794a6;
+    font-size: 12px;
+    margin-top: 6px;
+}
+
+/* INDICADORES GENERALES */
+
+.indicadores-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.indicador-card {
+    position: relative;
+    overflow: hidden;
+    min-height: 175px;
+    padding: 21px;
+
+    background: white;
+    border: 1px solid #e8edf4;
+    border-radius: 13px;
+
+    box-shadow: 0 4px 15px rgba(23, 48, 80, .045);
+    transition: transform .2s ease, box-shadow .2s ease;
+}
+
+.indicador-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 9px 24px rgba(23, 48, 80, .09);
+}
+
+.indicador-superior {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 18px;
+}
+
+.indicador-icono {
+    width: 43px;
+    height: 43px;
+    display: grid;
+    place-items: center;
+    border-radius: 11px;
+    font-size: 21px;
+    font-weight: bold;
+}
+
+.indicador-categoria {
+    color: #a0acbb;
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.indicador-card h3 {
+    color: #758398;
+    font-size: 12px;
+    font-weight: 600;
+    margin-bottom: 7px;
+}
+
+.indicador-valor {
+    display: block;
+    color: #193553;
+    font-size: 32px;
+    line-height: 1.2;
+    font-weight: 800;
+    letter-spacing: -.8px;
+}
+
+.indicador-card > p {
+    color: #9aa5b3;
+    font-size: 11px;
+    margin-top: 7px;
+}
+
+/* COLORES DE INDICADORES */
+
+.indicador-usuarios .indicador-icono {
+    background: #edf4ff;
+    color: #3479d5;
+}
+
+.indicador-clientes .indicador-icono {
+    background: #e9f7f4;
+    color: #269b83;
+}
+
+.indicador-empleados .indicador-icono {
+    background: #f1edff;
+    color: #7860c8;
+}
+
+.indicador-servicios .indicador-icono {
+    background: #fff3e7;
+    color: #d88a35;
+}
+
+/* ESTADOS DE SOLICITUDES */
+
+.estados-grid {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 14px;
+}
+
+.estado-card {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+
+    min-height: 105px;
+    padding: 18px;
+
+    background: white;
+    border: 1px solid #e8edf4;
+    border-radius: 12px;
+
+    box-shadow: 0 3px 12px rgba(23, 48, 80, .035);
+}
+
+.estado-indicador {
+    width: 5px;
+    height: 48px;
+    flex-shrink: 0;
+    border-radius: 10px;
+}
+
+.estado-card p {
+    color: #8290a3;
+    font-size: 11px;
+    font-weight: 600;
+    margin-bottom: 7px;
+}
+
+.estado-card strong {
+    color: #203751;
+    font-size: 27px;
+    font-weight: 800;
+}
+
+.estado-total .estado-indicador {
+    background: #3479d5;
+}
+
+.estado-pendiente .estado-indicador {
+    background: #e5a52f;
+}
+
+.estado-proceso .estado-indicador {
+    background: #438ce4;
+}
+
+.estado-completada .estado-indicador {
+    background: #2ba477;
+}
+
+.estado-cancelada .estado-indicador {
+    background: #df6060;
+}
+
+.total-general,
+.tabla-contador {
+    padding: 8px 13px;
+    background: #edf4ff;
+    border-radius: 7px;
+    color: #3473c4;
+    font-size: 11px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+/* TABLAS */
+
+.tabla-seccion {
+    padding: 24px;
+    background: white;
+    border: 1px solid #e8edf4;
+    border-radius: 13px;
+    box-shadow: 0 4px 15px rgba(23, 48, 80, .04);
+}
+
+.tabla-seccion .titulo-seccion {
+    margin-bottom: 22px;
+}
+
+.tabla-responsive {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.tabla-profesional {
+    width: 100%;
+    min-width: 550px;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+.tabla-profesional thead th {
+    padding: 15px 17px;
+    background: #f5f8fc;
+
+    color: #64758c;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: .5px;
+
+    border-top: 1px solid #eaf0f6;
+    border-bottom: 1px solid #e5ebf3;
+}
+
+.tabla-profesional thead th:first-child {
+    border-radius: 7px 0 0 0;
+}
+
+.tabla-profesional thead th:last-child {
+    border-radius: 0 7px 0 0;
+}
+
+.tabla-profesional tbody td {
+    padding: 16px 17px;
+    color: #56677d;
+    font-size: 13px;
+    border-bottom: 1px solid #edf1f6;
+}
+
+.tabla-profesional tbody tr:last-child td {
+    border-bottom: none;
+}
+
+.tabla-profesional tbody tr {
+    transition: background .2s ease;
+}
+
+.tabla-profesional tbody tr:hover {
+    background: #f8faff;
+}
+
+/* NOMBRES DE REGISTROS */
+
+.nombre-registro {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+}
+
+.nombre-registro strong {
+    color: #263c57;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.registro-icono,
+.empleado-icono {
+    width: 34px;
+    height: 34px;
+    display: grid;
+    place-items: center;
+    flex-shrink: 0;
+    border-radius: 9px;
+    font-size: 17px;
+}
+
+.registro-icono {
+    color: #3479d5;
+    background: #edf4ff;
+}
+
+.empleado-icono {
+    color: #705bc0;
+    background: #f1edff;
+}
+
+/* CANTIDADES Y CARGOS */
+
+.cantidad-badge {
+    display: inline-block;
+    min-width: 38px;
+    padding: 7px 12px;
+    text-align: center;
+
+    border-radius: 7px;
+    background: #edf4ff;
+    color: #286cc4;
+
+    font-size: 12px;
+    font-weight: 800;
+}
+
+.cargo-texto {
+    display: inline-block;
+    padding: 6px 10px;
+    border-radius: 6px;
+    background: #f1f4f8;
+    color: #596b82;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+/* TABLA VACÍA */
+
+.tabla-vacia {
+    padding: 30px !important;
+    text-align: center;
+    color: #8b98a9 !important;
+    font-size: 13px !important;
+}
+
+/* PIE */
+
+.reportes-footer {
+    padding: 20px 0 5px;
+    color: #9aa6b5;
+    font-size: 11px;
+    text-align: center;
+}
+
+/* TABLET */
+
+@media (max-width: 1100px) {
+
+    .indicadores-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .estados-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+}
+
+/* MÓVIL */
+
+@media (max-width: 700px) {
+
+    .reportes-contenido {
+        padding: 20px 15px;
+    }
+
+    .reportes-encabezado {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .reportes-encabezado h1 {
+        font-size: 25px;
+    }
+
+    .indicadores-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 11px;
+    }
+
+    .indicador-card {
+        padding: 15px;
+        min-height: 160px;
+    }
+
+    .indicador-valor {
+        font-size: 27px;
+    }
+
+    .indicador-card h3 {
+        font-size: 11px;
+    }
+
+    .estados-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 10px;
+    }
+
+    .estado-card {
+        padding: 13px;
+        min-height: 90px;
+    }
+
+    .estado-card strong {
+        font-size: 23px;
+    }
+
+    .titulo-seccion {
+        align-items: flex-start;
+    }
+
+    .titulo-seccion h2 {
+        font-size: 16px;
+    }
+
+    .tabla-seccion {
+        padding: 17px 13px;
+    }
+
+}
+
+@media (max-width: 390px) {
+
+    .indicadores-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .estados-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .total-general,
+    .tabla-contador {
+        font-size: 9px;
+        padding: 7px 9px;
+    }
+
+}

@@ -1,0 +1,20 @@
+
+# Dependencias de Composer
+/vendor/
+
+# Credenciales privadas de correo
+/config/correo.php
+
+# Fotografías personales
+/uploads/perfiles/*
+!/uploads/perfiles/.gitkeep
+
+# Archivos de entorno y registros
+.env
+.env.*
+*.log
+
+# Archivo temporal de pruebas
+/probar_correo.php
+/config/conexion.php
+/prueba.php
